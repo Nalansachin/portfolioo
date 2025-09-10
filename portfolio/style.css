@@ -1,0 +1,146 @@
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark Blue-Gray */
+            color: #E5E7EB; /* Light Gray */
+            padding: 10px;
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .accent-color {
+            color: #38bdf8; /* Sky Blue */
+        }
+        .bg-accent {
+            background-color: #38bdf8;
+        }
+        .border-accent {
+            border-color: #38bdf8;
+        }
+        .skill-badge {
+            background-color: #374151; /* Medium Gray */
+            color: #D1D5DB; /* Lighter Gray */
+        }
+
+        #Portfolio{
+            border-radius: 10px;
+            padding-top: 8px;
+            padding-left: 600px;
+            padding-bottom: 8px;
+            background-color: rgb(245, 245, 235);
+            color: Black;
+            border-bottom: none;
+            margin-bottom:100px;
+            }
+
+        #aboutme{
+            padding-left:150px;
+            padding-bottom: 100%;
+            padding: 20px;
+            border-bottom:8px solid rgb(58,21,98);
+            background-color:blueviolet;
+            border-radius: 10px;
+            justify-content: center;
+            
+        }
+        #aboutme h2{
+
+        font-size: 30px;
+        color: #111827;
+        margin-bottom: 10px;
+        border-bottom:5px solid rgb(11, 3, 19);
+        display:inline-block;
+        padding-bottom: 8px;
+        }
+
+        .skills{
+            display: flex;
+            flex-direction:column;
+            gap:12px;
+            margin-top:10px;
+            border-radius: 10px;
+            padding-bottom: 100%;
+            padding: 20px;
+            border-bottom:8px solid rgb(58, 21, 98);
+            background-color:blueviolet;
+            margin-top:100px;
+        }
+        .skills h2{
+
+        
+            
+            font-size: 30px;
+            color: #111827;
+            margin-bottom: 10px;
+            border-bottom:5px solid rgb(14, 13, 13);
+            display: inline-block;
+            padding-bottom: 8px;
+        }
+            
+        
+        .skills-item{
+            background: #D1D5DB;
+            padding:15px;
+            border: radius 20px;
+            text-align:center;
+            font-weight: bold;
+            color:green;
+            border-radius: 20px;
+
+        }
+
+        /*Project section*/
+
+        .project-section{
+            color:black;
+            font-size: bold;
+            margin-bottom:80px;
+            border-bottom: 2px solid white;
+            margin-top:20%;
+            padding-bottom:8px;
+            border-radius: 10px;
+            background-color: #374151;
+        
+
+                
+        }
+
+        .project-section h2{
+            color:white;
+            padding-left: 10px;
+        }
+
+        .project-section h3{
+            text-align: center;
+        }
+
+
+        .project-card{
+            background-color:grey;
+            padding:30px;
+            padding-left: 10px;
+            padding-right: 10px;
+            border-radius: 10px;
+            margin-bottom:10px;
+            border-bottom:5px solid rgba(95, 89, 89, 0.316);
+        }
+
+        .contact button{
+            
+            border-radius: 10px;
+            padding-inline: 30px;
+            padding-top: 10px;
+            padding-right: 10px;
+            padding-left: 10px;
+            padding-bottom: 10px;
+            background-color:white;
+
+
+
+        }
+
+        .contact{
+            padding-left: 700px;
+        }
